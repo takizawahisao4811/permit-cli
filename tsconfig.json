@@ -1,0 +1,13 @@
+{
+	"extends": "@sindresorhus/tsconfig",
+	"compilerOptions": {
+		"jsx": "react",
+		"moduleResolution": "node16",
+		"module": "Node16",
+		"outDir": "dist",
+		"noUncheckedIndexedAccess": true,
+		"strict": true
+	},
+	"include": ["source"],
+	"exclude": ["node_modules", "source/lib/api"]
+}
